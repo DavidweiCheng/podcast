@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Davidwei 的私房 Podcast</title>
+    <link>https://yourusername.github.io/podcast/</link>
+    <description>來自 Google Drive 的私有 Podcast</description>
+    <language>zh-tw</language>
+    <itunes:author>Davidwei</itunes:author>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:image href="https://yourusername.github.io/podcast/cover.jpg"/>
+    <itunes:category text="Personal Journals"/>
+
+    <item>
+      <title>第一集：我的測試音檔</title>
+      <description>用 Google Drive 製作 Podcast 音檔</description>
+      <pubDate>Mon, 04 Aug 2025 10:00:00 +0800</pubDate>
+      <enclosure url="https://drive.google.com/uc?export=download&id=1ABCxyz123456"
+                 length="1234567"
+                 type="audio/mpeg"/>
+      <guid>1ABCxyz123456</guid>
+    </item>
+  </channel>
+</rss>
